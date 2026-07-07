@@ -1,0 +1,289 @@
+/* ==========================================
+   DEPÓSITO YPIRANGA
+   STYLE.CSS
+   ========================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ========= VARIÁVEIS ========= */
+
+:root{
+
+    --primary:#5A2D82;
+    --primary-dark:#442062;
+    --secondary:#FFD54F;
+
+    --white:#ffffff;
+    --light:#f7f7f7;
+    --gray:#777;
+    --dark:#222;
+
+    --shadow:0 12px 30px rgba(0,0,0,.10);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+    --container:1200px;
+
+}
+
+/* ========= RESET ========= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    color:var(--dark);
+    background:var(--white);
+    line-height:1.6;
+
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+
+    width:90%;
+    max-width:var(--container);
+    margin:auto;
+
+}
+
+/* ========= HEADER ========= */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:0 3px 18px rgba(0,0,0,.08);
+
+}
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+.logo img{
+
+    height:65px;
+
+}
+
+.menu{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.menu a{
+
+    color:var(--dark);
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.menu a:hover{
+
+    color:var(--primary);
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow);
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}
+
+.btn-outline{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+    background:transparent;
+
+}
+
+.btn-outline:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ========= HERO ========= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+
+    rgba(0,0,0,.45),
+
+    rgba(0,0,0,.45)
+
+    ),
+
+    url("../img/banner/banner-1.png") center/cover;
+
+}
+
+.hero-content{
+
+    max-width:620px;
+
+    color:#fff;
+
+}
+
+.hero h1{
+
+    font-size:3.5rem;
+
+    line-height:1.15;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    font-size:1.15rem;
+
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.hero .btn-outline{
+
+    border-color:#fff;
+
+    color:#fff;
+
+}
+
+.hero .btn-outline:hover{
+
+    background:#fff;
+
+    color:var(--primary);
+
+}
+
+/* ========= TÍTULOS ========= */
+
+.section{
+
+    padding:90px 0;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:2.3rem;
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.section-subtitle{
+
+    text-align:center;
+
+    color:var(--gray);
+
+    max-width:700px;
+
+    margin:0 auto 55px;
+
+}
